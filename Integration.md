@@ -13,3 +13,6 @@ The central element is the widget id which needs to be known by the hub as it is
 Example: Lets assume that you have a temperature sensor registered on your smart home hub. To display its value on the PhiBoard you would create an appropriate widget that gets an unique id. PhiBoard will then periodically request the value on the hub using this is. The hub then knows that this id belongs to your temperature sensor and returns it's value.
 
 # Actions
+Some widgets only display data while others trigger an action, i.e a button, a slider or toggle. There are even widgets that can do both or some that even can trigger different actions such as the multibutton. There are two different types of actions:
+## PhiAction: tbd
+## HubAction: tbd
