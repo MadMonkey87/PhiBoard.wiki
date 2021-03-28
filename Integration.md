@@ -20,3 +20,14 @@ Performs an action directly on the PhiBoard, i.e launch a dashboard or a local a
 
 ## HubAction
 Sends a request to the hub where it triggers an specific action. This request always contains the widget id and in some cases even an optional parameter.
+
+# Api
+PhiBoard offers a simple api that allows you to configure the device, i.e setting up the dashboards and other settings. Important depending on the current power state of the PhiBoard you might need to activate this on the device.
+
+# State
+PhiBoard will periodically send some state informations to the hub. This includes:
+ - Battery state
+ - Network state
+ - Temperature and Humidity
+ - Memory usage
+ - Time
