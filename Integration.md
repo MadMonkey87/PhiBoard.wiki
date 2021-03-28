@@ -14,5 +14,7 @@ Example: Lets assume that you have a temperature sensor registered on your smart
 
 # Actions
 Some widgets only display data while others trigger an action, i.e a button, a slider or toggle. There are even widgets that can do both or some that even can trigger different actions such as the multibutton. There are two different types of actions:
-## PhiAction: tbd
-## HubAction: tbd
+
+## PhiAction: performs an action directly on the PhiBoard, i.e launch a dashboard or a local app.
+
+## HubAction: sends a request to the hub where it triggers an specific action. This request always contains the widget id and in some cases even an optional parameter.
